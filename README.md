@@ -10,6 +10,20 @@ model calls it, the search runs locally in the page over the document's
 sections, and only the matching sections go back to the model — a tiny
 retrieval-augmented chat with no backend.
 
+Live demo: https://vishek9.github.io/angular-TyagiChat/
+
+## Use your own document
+
+- **Upload** a `.txt`, `.md`, `.csv` (up to 2 MB) or `.pdf` (up to 10 MB,
+  text extracted client-side with [pdf.js](https://mozilla.github.io/pdf.js/);
+  scanned/image PDFs have no readable text), or **paste text** into the box
+  and load it.
+- The text is chunked into sections in the browser, shown on the page, and
+  `search_document` + mock answers search that document.
+- **Back to sample document** restores the built-in library guide.
+- Nothing is uploaded to any server: reading, chunking and searching all
+  happen in the visitor's browser.
+
 ## Run it
 
 ```bash
